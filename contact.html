@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <link rel="stylesheet" href="style.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Loving Homes | تواصل</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <div class="topbar container">
+      <div class="logo">🐶 <span>Loving Homes</span></div>
+      <nav>
+        <a href="index.html">الرئيسية</a>
+        <a href="about.html">عن الفندق</a>
+        <a href="facilities.html">المرافق</a>
+        <a href="services.html">الخدمات</a>
+        <a href="packages.html">الباقات</a>
+        <a href="gallery.html">الصور</a>
+        <a href="contact.html" class="active">تواصل</a>
+      </nav>
+      <div class="accessibility">
+        <button onclick="toggleDark()">🌙</button>
+        <button onclick="increaseFont()">A+</button>
+        <button onclick="decreaseFont()">A-</button>
+        <button onclick="changeReadableFont()">خط واضح</button>
+        <button onclick="resetFontStyle()">الخط الاصلي</button>
+        <button onclick="readText()">🔊</button>
+      </div>
+    </div>
+  </header>
+
+  <section>
+    <div class="container">
+      <h1 class="section-title">تواصل معنا</h1>
+      <p class="section-text">
+        يمكن للعملاء التواصل معنا لطلب المزيد من المعلومات او الاستفسار عن الباقات المناسبة او ترتيب باقات مخصصة.
+      </p>
+
+      <form>
+        <input type="text" placeholder="الاسم الكامل" aria-label="الاسم الكامل">
+        <input type="email" placeholder="البريد الالكتروني" aria-label="البريد الالكتروني">
+        <input type="text" placeholder="اسم الكلب" aria-label="اسم الكلب">
+        <select aria-label="اختر نوع الباقة">
+          <option>اختر نوع الباقة</option>
+          <option>الباقة المميزة</option>
+          <option>الباقة الكلاسيكية</option>
+          <option>باقة اليوم</option>
+          <option>باقة مخصصة</option>
+        </select>
+        <textarea placeholder="اكتب رسالتك هنا" aria-label="الرسالة"></textarea>
+        <button type="submit">ارسال الطلب</button>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 Loving Homes Dog Hotel</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
